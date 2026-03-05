@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin UX-URDUJA-YOT</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login-page">
+  <div class="login-card">
+    <h1>Admin <span>Login</span></h1>
+    <input type="password" id="admin-pass" placeholder="Password">
+    <button id="login-btn">Login</button>
+  </div>
+</div>
+
+<div id="admin-dashboard" style="display:none;">
+  <div class="admin-side">
+    <h2>UX-<span>Admin</span></h2>
+    <div class="aside-item active" data-sec="dashboard">Dashboard</div>
+    <div class="aside-item" data-sec="upload">Upload</div>
+    <div class="aside-item" data-sec="manage">Manage</div>
+    <div class="aside-item" id="logout-btn">Logout</div>
+  </div>
+  <div class="admin-main">
+    <div id="dashboard-panel" class="panel-sec active">
+      <h2>Total Videos: <span id="total-videos">0</span></h2>
+      <h2>Total Views: <span id="total-views">0</span></h2>
+    </div>
+    <div id="upload-panel" class="panel-sec">
+      <input type="text" id="video-title" placeholder="Video title">
+      <input type="file" id="video-file">
+      <label><input type="checkbox" id="video-featured"> Featured</label>
+      <button id="upload-video-btn">Upload Video</button>
+    </div>
+    <div id="manage-panel" class="panel-sec">
+      <div id="video-list"></div>
+    </div>
+  </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
